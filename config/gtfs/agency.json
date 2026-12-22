@@ -2,6 +2,10 @@
   "agency_id": "1",
   "agency_id_comment": "Edmonton Transit Service ONLY",
   "target_route_type_id": 0,
+  "other_known_route_type_ids": [
+    3
+  ],
+  "other_known_route_type_ids_comment": "Bus agency module(s) released",
   "default_color": "005087",
   "default_color_comment": "BLUE",
   "default_color_enabled": true,
